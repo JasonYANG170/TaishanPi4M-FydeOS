@@ -1,0 +1,16 @@
+/inputs/
+/out/
+/stock/
+/vendor-root/
+__pycache__/
+*.pyc
+*.img
+*.raw
+*.img.*
+*.bin
+*.dtb
+*.dtbo
+*.apk
+*.log
+*.pk8
+*.pem
